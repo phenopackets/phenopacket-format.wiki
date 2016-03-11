@@ -1,3 +1,3 @@
 
- * [Tutorial]
- * [Overview-of-Phenotype-Exchange-Format]
+ * [[Tutorial]]
+ * [[Overview-of-Phenotype-Exchange-Format]]
