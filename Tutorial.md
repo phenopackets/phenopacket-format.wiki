@@ -1,5 +1,4 @@
 
-
 ## Walk-through example
 
 
@@ -96,7 +95,8 @@ description to the phenotype, to complement or extend the ontological
 one.
 
 Similarly, the association itself can have evidence and additional
-provenance and audit information associated with it.
+provenance and audit information associated with it. This is shown in
+the following example:
 
 ```
 phenotype_profile:
@@ -122,6 +122,10 @@ phenotype_profile:
         - id: HP:0007354
           label: Amyotrophic lateral sclerosis
 ```
+
+The example can be visualized as:
+
+![figure](https://raw.githubusercontent.com/phenopackets/phenopacket-format/master/images/person-example.png)
 
 ## Variant Example
 
