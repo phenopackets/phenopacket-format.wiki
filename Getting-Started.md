@@ -1,6 +1,7 @@
 
  * [[Tutorial]]
  * [[JSON Schema]]
+ * [[YAML-and-JSON]]
  * [[Identifiers]]
  * [[Use-of-Ontologies]]
  * Language-specific bindings
