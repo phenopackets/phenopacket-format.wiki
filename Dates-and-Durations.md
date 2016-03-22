@@ -13,9 +13,9 @@ We usually allow partial information. For example, we may have information on th
 
 See the [reference implementation](https://github.com/phenopackets/phenopacket-reference-implementation/) for more details.
 
-__Disease__s and __Phenotype__s are both subtypes of __Condition__s
+__Disease__ and __Phenotype__ are both subtypes of __Condition__
 
-A Condition can have both an __onset__ and an __offset__, both of which are instances of __TemporalRegion__s
+A Condition can have both an __onset__ and an __offset__, both of which are instances of a __TemporalRegion__
 
 A TR can be specified using a combination of
 
