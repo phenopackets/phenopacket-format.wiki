@@ -22,7 +22,7 @@ persons:
     sex: M
 ```
 
-Note that in YAML, a `-` denotes an element in a list. The value of the `person`
+Note that in YAML, a `-` denotes an element in a list. The value of the `persons`
 property is always a list.
 
 Here we are providing a DOB for the first person, and biological sexes
