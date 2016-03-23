@@ -8,9 +8,9 @@ This is shown in the following example:
 
 ```
 persons:
-  - id: #1
+  - id: "#1"
 phenotype_profile:
-  - entity: #1
+  - entity: "#1"
     phenotype:
       types:
         - id: HP:0003560
@@ -100,6 +100,8 @@ Here we recommend the use of hash-prefixed identifiers, such as:
 These start with a hash, and are followed by alphanumeric characters,
 or the symbols `-`, `_` or `/`. These absolutely should not include `:`s,
 as this will cause them to be interpreted as a CURIE.
+
+__IMPORTANT NOTE__ when using yaml syntax, remember to quote these, otherwise they are interpreted as comments!
 
 When these are expanded to URIs, the URI of the base document for the
 phenopacket is used (see later), which guarantees uniqueness for the
