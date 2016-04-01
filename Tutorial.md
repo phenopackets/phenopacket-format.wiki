@@ -11,14 +11,14 @@ on these cases will follow).
 
 We list all people inside a `persons` block:
 
-```
+```yaml
 persons:
-  - id: #1
+  - id: "#1"
     date_of_birth: 1999-01-01
     sex: M
-  - id: #2
+  - id: "#2"
     sex: M
-  - id: #3
+  - id: "#3"
     sex: M
 ```
 
