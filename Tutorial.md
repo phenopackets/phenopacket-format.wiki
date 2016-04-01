@@ -43,9 +43,9 @@ and diseases.
 We first list any disease diagnoses. We only have one, for person
 number 1:
 
-```
+```yaml
 disease_diagnoses:
-  - entity: #1
+  - entity: "#1"
     disease_occurrence:
       types:
         - id: OMIM:615426
@@ -69,14 +69,14 @@ negative assertions later on.
 Next up is phenotype associations. Let's start with a two phenotypes
 for person 1:
 
-```
+```yaml
 phenotype_profile:
-  - entity: #1
+  - entity: "#1"
     phenotype:
       types:
         - id: HP:0003560
           label: Muscular dystrophy
-  - entity: #1
+  - entity: "#1"
     phenotype:
       types:
         - id: HP:0007354
@@ -98,9 +98,9 @@ Similarly, the association itself can have evidence and additional
 provenance and audit information associated with it. This is shown in
 the following example:
 
-```
+```yaml
 phenotype_profile:
-  - entity: #1
+  - entity: "#1"
     phenotype:
       types:
         - id: HP:0003560
@@ -116,7 +116,7 @@ phenotype_profile:
         source:
           id: PMID:23455423
           title: Mutations in prion-like domains in hnRNPA2B1 and hnRNPA1 cause multisystem proteinopathy and ALS
-  - entity: #1
+  - entity: "#1"
     phenotype:
       types:
         - id: HP:0007354
