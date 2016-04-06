@@ -6,7 +6,7 @@ frequently used, as opposed to nesting objects.
 
 This is shown in the following example:
 
-```
+```yaml
 persons:
   - id: "#1"
 phenotype_profile:
@@ -117,7 +117,7 @@ then an identifier `/patient/1` will be expanded to
 
 ## Declaring a base URI
 
-```
+```yaml
 context:
     base: http://mypatientregistry/
 ```
