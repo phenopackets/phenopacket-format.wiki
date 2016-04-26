@@ -5,4 +5,4 @@ Note that the JSON-Schema is currently highly repetitive in structure, due to th
 
 Currently the JSON-Schema is automatically generated from the reference implementation model.
 
-We also provide [Protobuf].
+We also provide [Protobuf](Protobuf).
