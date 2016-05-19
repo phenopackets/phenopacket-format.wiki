@@ -118,8 +118,8 @@ then an identifier `/patient/1` will be expanded to
 ## Declaring a base URI
 
 ```yaml
-context:
-    base: http://mypatientregistry/
+'@context':
+    '@base': http://mypatientregistry/
 ```
 
 We do not provide recommendations as to whether that URI must be a URL
