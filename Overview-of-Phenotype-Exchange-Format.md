@@ -34,7 +34,7 @@ Phenotypes	Representation of phenotypic features using an ontology term with a r
 ### Age of onset	
 Each phenotype can be indicated the exact age, or age range, for which the phenotype first manifested. ISO year and month standards should be followed, or the use of ontology terms from HPO for age ranges are recommended.	
 
- `2016-01-19`
+ `P43Y08M`
  or
  `Adult onset (HP:0003581)`
 
